@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Email Signup — Gourmet Haven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page signup-page" style="background-image:url('img5.jpg')">
+  <button class="menu-dot" onclick="toggleMenu()">⋮</button>
+  <aside id="siteNav" class="side-menu"><button class="close" onclick="toggleMenu()">✕</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="ourstory.html">Our Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Reservations</a>
+      <a href="orderonline.html">Order Online</a>
+      <a href="signup.html">Email Signup</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </aside>
+  <div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+
+  <main class="plain-card">
+    <h1>Join our mailing list</h1>
+    <p>Get seasonal menus, events, and exclusive offers.</p>
+    <form onsubmit="event.preventDefault(); alert('Thanks — you are subscribed!')">
+      <input required type="email" placeholder="Your email address" />
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

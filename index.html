@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gourmet Haven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page home">
+
+  <button class="menu-dot" aria-label="Open menu" onclick="toggleMenu()">⋮</button>
+
+  <aside id="siteNav" class="side-menu" aria-hidden="true">
+    <button class="close" onclick="toggleMenu()">✕</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="ourstory.html">Our Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Reservations</a>
+      <a href="orderonline.html">Order Online</a>
+      <a href="signup.html">Email Signup</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </aside>
+
+  <div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+
+  <header class="hero hero-home" role="banner" style="background-image:url('img9.jpg')">
+    <div class="hero-inner">
+      <div class="crest">GH</div>
+      <h1 class="logo">Gourmet Haven</h1>
+      <p class="slogan">Where Elegance Meets Flavor</p>
+      <div class="hero-ctas">
+        <a class="btn" href="menu.html">View Menu</a>
+        <a class="btn ghost" href="ourstory.html">Our Story</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="card story-preview">
+      <h2>Our Story</h2>
+      <p>At Gourmet Haven, dining is an intimate celebration of taste and atmosphere. Our menu is curated with passion and served in a setting crafted for calm sophistication — every bite a memory.</p>
+      <p class="center"><a class="link" href="ourstory.html">Read More</a></p>
+    </section>
+
+    <section class="card gallery-preview">
+      <h2>Gallery</h2>
+      <div class="grid">
+        <img src="img11.jpg" alt="Interior">
+        <img src="img12.jpg" alt="Dish">
+        <img src="img10.jpg" alt="Ambience">
+        <img src="img5.jpg" alt="Dining">
+      </div>
+    </section>
+
+    <section class="card chefs-preview">
+      <h2>Chef's Choice</h2>
+      <div class="cards">
+        <figure><img src="img16.jpg" alt=""><figcaption>Truffle Tagliatelle — ₹1,360</figcaption></figure>
+        <figure><img src="img17.jpg" alt=""><figcaption>Seared Salmon — ₹1,020</figcaption></figure>
+        <figure><img src="img18.jpg" alt=""><figcaption>Chocolate Soufflé — ₹500</figcaption></figure>
+      </div>
+      <p class="center"><a class="btn" href="menu.html">Open Full Menu</a></p>
+    </section>
+
+    <section class="card contact-preview">
+      <h2>Contact & Reservations</h2>
+      <p>📍 123 Luxury Lane, Gourmet City</p>
+      <p>📞 +91 98765 43210 &nbsp;|&nbsp; ✉ reservations@gourmethaven.com</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © Gourmet Haven — All rights reserved
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+

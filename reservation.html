@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reservations — Gourmet Haven</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page reserve-page" style="background-image:url('img5.jpg')">
+  <button class="menu-dot" onclick="toggleMenu()">⋮</button>
+  <aside id="siteNav" class="side-menu"><button class="close" onclick="toggleMenu()">✕</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="ourstory.html">Our Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Reservations</a>
+      <a href="orderonline.html">Order Online</a>
+      <a href="signup.html">Email Signup</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </aside>
+  <div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+
+  <main class="plain-card">
+    <h1>Reserve a Table</h1>
+    <form onsubmit="event.preventDefault(); alert('Reservation requested — we will confirm by email!')">
+      <input required placeholder="Full name" />
+      <input required type="email" placeholder="Email" />
+      <input required type="date" />
+      <select required>
+        <option>6:00 PM</option>
+        <option>7:00 PM</option>
+        <option>8:00 PM</option>
+        <option>9:00 PM</option>
+      </select>
+      <input required type="number" min="1" max="20" value="2" />
+      <button class="btn" type="submit">Request Reservation</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

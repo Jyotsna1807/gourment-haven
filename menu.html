@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gourmet Haven — Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page menu-page" style="background-image:url('img8.jpg')">
+
+  <button class="menu-dot" aria-label="Open menu" onclick="toggleMenu()">⋮</button>
+  <aside id="siteNav" class="side-menu" aria-hidden="true">
+    <button class="close" onclick="toggleMenu()">✕</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="ourstory.html">Our Story</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Reservations</a>
+      <a href="orderonline.html">Order Online</a>
+      <a href="signup.html">Email Signup</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </aside>
+  <div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+
+  <header class="menu-header">
+    <h1>Our Menu</h1>
+    <a class="back" href="index.html">← Home</a>
+  </header>
+
+  <main class="menu-content">
+    <!-- Bites -->
+    <section class="menu-block">
+      <h2>Bites</h2>
+      <ul>
+        <li><div><strong>Mochiko Chicken Nuggets</strong><small>kewpie, japanese bbq, lemon</small></div><div class="price">₹1,020</div></li>
+        <li><div><strong>Chilled Edamame</strong><small>sweet soy, ichimi, lemon</small> <span class="tag">vegan</span></div><div class="price">₹680</div></li>
+        <li><div><strong>Crispy Rock Shrimp</strong><small>spicy aioli, chives, scallions</small></div><div class="price">₹1,360</div></li>
+        <li><div><strong>Spicy Tuna Crispy Rice (4PC)</strong><small>ginger shoyu, spicy aioli, chives</small></div><div class="price">₹1,360</div></li>
+        <li><div><strong>Cucumber and Melons</strong><small>white soy, shiso, sesame</small> <span class="tag">vegan</span></div><div class="price">₹850</div></li>
+        <li><div><strong>Chilled Baby Bok Choy</strong><small>orange gomashio, scallion, sesame</small> <span class="tag">GF, vegan</span></div><div class="price">₹680</div></li>
+        <li><div><strong>Cheeseburger Spring Roll (3PC)</strong><small>sweet and sour sauce</small></div><div class="price">₹1,020</div></li>
+        <li><div><strong>Steamed Pork Dumplings (4PC)</strong><small>spicy shoyu</small></div><div class="price">₹850</div></li>
+      </ul>
+    </section>
+
+    <!-- Sushi & Sashimi -->
+    <section class="menu-block">
+      <h2>Sushi & Sashimi</h2>
+      <ul>
+        <li><div><strong>Shrimp Tempura Roll</strong><small>cucumber, yuzu kosho, asparagus, avocado, baby shiso</small></div><div class="price">₹1,360</div></li>
+        <li><div><strong>Spicy Tuna Roll</strong><small>spicy aioli, chive, cucumber</small> <span class="tag">GF</span></div><div class="price">₹1,620</div></li>
+        <li><div><strong>Vegetable Roll</strong><small>avocado, tempura asparagus, creamy sesame sauce, crispy shallot</small> <span class="tag">vegan</span></div><div class="price">₹1,190</div></li>
+        <li><div><strong>Hamachi Scallion Roll</strong><small>yellowtail, serrano, belles ponzu</small> <span class="tag">GF</span></div><div class="price">₹1,190</div></li>
+        <li><div><strong>Salmon Avocado Roll</strong><small>ora king salmon, avocado, tempura asparagus, sweet soy</small></div><div class="price">₹1,620</div></li>
+        <li><div><strong>Watermelon Sashimi</strong><small>crispy garlic, pickled cucumber, lime, palm sugar vinaigrette</small> <span class="tag">GF, vegan</span></div><div class="price">₹1,190</div></li>
+        <li><div><strong>Yellowtail Sashimi</strong><small>ponzu, serrano, shiso</small> <span class="tag">GF</span></div><div class="price">₹1,530</div></li>
+      </ul>
+    </section>
+
+    <!-- Burgers & Buns -->
+    <section class="menu-block">
+      <h2>Burgers & Buns</h2>
+      <ul>
+        <li><div><strong>Teriyaki Cheeseburger</strong><small>kobe beef patty, l.t.o, american cheese, pickles, special sauce</small></div><div class="price">₹1,530</div></li>
+        <li><div><strong>Fried Chicken Sandwich</strong><small>pineapple, coleslaw, pickles, spicy aioli</small></div><div class="price">₹1,360</div></li>
+        <li><div><strong>Pork Bao Buns (2PC)</strong><small>hoisin, kimchi, pickled cucumber, chili</small></div><div class="price">₹1,190</div></li>
+        <li><div><strong>Shrimp Katsu Bao (2PC)</strong><small>tiger shrimp katsu, lime honey aioli, cucumber and ginger pickles</small></div><div class="price">₹1,360</div></li>
+      </ul>
+      <p class="muted small">add fries or salad <strong>₹340</strong></p>
+    </section>
+
+    <!-- Brunchtime -->
+    <section class="menu-block">
+      <h2>Brunchtime</h2>
+      <ul>
+        <li><div><strong>Egg Sandwich</strong><small>applewood smoked bacon, japanese bbq sauce, provolone, sunny egg, tomato chili jam, avocado, english muffin</small></div><div class="price">₹1,190</div></li>
+        <li><div><strong>Soft Scramble</strong><small>smoked salmon, english muffin, herb roasted tomato, chili & herb crème fraîche</small></div><div class="price">₹1,700</div></li>
+        <li><div><strong>Avocado Toast</strong><small>hemp togarashi, chives, lemon, grilled sourdough</small> <span class="tag">vegan</span></div><div class="price">₹1,190</div></li>
+        <li><div><strong>Burrito</strong><small>soft scrambled egg, housemade pork chorizo, jack cheese, crispy potato, scallions, serrano aioli</small></div><div class="price">₹1,360</div></li>
+      </ul>
+    </section>
+
+    <!-- Salads & Bowls -->
+    <section class="menu-block">
+      <h2>Salads & Bowls</h2>
+      <ul>
+        <li><div><strong>Shrimp & Avocado Salad</strong><small>bibb lettuce, snow peas, honey sesame vinaigrette</small> <span class="tag">GF</span></div><div class="price">₹1,960</div></li>
+        <li><div><strong>Rainbow Rice Bowl</strong><small>herb steamed rice, bokchoy, pickled ginger, cucumber, baby turnips, watermelon radish, okinawa sweet potato, sweet soy onions, scallions</small></div><div class="price">₹1,360</div></li>
+        <li class="note small muted">chicken teriyaki +₹510 / kalbi short rib +₹1,020 / ponzu salmon +₹1,190</li>
+        <li><div><strong>Miso Maple Salad</strong><small>gem lettuce, crispy quinoa, avocado, heart of palm, jicama, snow peas, miso maple vinaigrette</small> <span class="tag">GF, vegan</span></div><div class="price">₹1,500</div></li>
+        <li><div><strong>The Tiki Chop</strong><small>kale, cucumber, cherry tomatoes, snap peas, radish, iceberg, chili crisp, furikake tempura flakes, sesame ranch dressing</small> <span class="tag">vegetarian</span></div><div class="price">₹1,440</div></li>
+        <li><div><strong>Belles Poke Bowl</strong><small>tropical fruit, avocado mousse, crispy shallot, seasoned rice, gem lettuce, nori, spicy soy dressing — choice of ahi tuna or salmon</small></div><div class="price">₹2,380</div></li>
+        <li><div><strong>Garlic Butter Noodle</strong><small>chili crunch, garlic butter, scallions, shiitake mushrooms</small> <span class="tag">vegetarian</span></div><div class="price">₹1,440</div></li>
+        <li class="note small muted">chicken teriyaki +₹510 / kalbi short rib +₹1,020 / ponzu salmon +₹1,190</li>
+      </ul>
+    </section>
+
+    <!-- Sides -->
+    <section class="menu-block">
+      <h2>Sides</h2>
+      <ul>
+        <li><div><strong>Sautéed Green Beans</strong><small>shiitake oil, crispy shallots, chili garlic dressing, scallions</small></div><div class="price">₹830</div></li>
+        <li><div><strong>Herb Steamed Rice</strong><small>coconut oil, furikake, shio konbu, herbs</small> <span class="tag">vegetarian</span></div><div class="price">₹680</div></li>
+        <li><div><strong>Fries</strong><small>truffle aioli, parsley</small></div><div class="price">₹680</div></li>
+        <li><div><strong>Grilled Street Corn</strong><small>furikake, cotija cheese, truffle aioli, lime, shio konbu, chili</small> <span class="tag">vegetarian</span></div><div class="price">₹830</div></li>
+        <li><div><strong>Miso Eggplant</strong><small>den miso, chive</small> <span class="tag">GF, vegan</span></div><div class="price">₹680</div></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">© Gourmet Haven</footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
